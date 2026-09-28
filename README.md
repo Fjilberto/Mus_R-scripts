@@ -1,4 +1,4 @@
-#R-scripts used in the paper Diversity in mussels of the genus Mytilus across the Uruguayan coast suggests anthropogenic introduction
+#R scripts used in analysis of the paper Rapid genus-level identification in mussels of Aulacomya, Choromytilus, Mytilus, and Perna genus using PCR-HRM
 
 The following script in R where used to perform the following analysis or to plot different results:
 
